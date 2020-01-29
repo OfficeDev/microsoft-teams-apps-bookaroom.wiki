@@ -8,10 +8,11 @@ If any of your favorited rooms are not available or if you want to book a roomsa
 
 Its currently designed to work only in personal scope.
 
-A end-user interating with Book-a-room bot: 
-![Manage your favorite rooms](/Images/Readme-2.png)
-![User favorite rooms](/Images/Readme-1.png)
-![Room booking confirmation](/Images/Readme-3.png)
+A end-user interating with Book-a-room bot:
+[[/Images/Readme-2.png|Manage your favorite rooms]]
+[[/Images/Readme-1.png|User favorite rooms]]
+[[/Images/Readme-3.png|Room booking confirmation]]
+
 
 
 
