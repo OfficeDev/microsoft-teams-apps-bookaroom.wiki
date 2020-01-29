@@ -33,8 +33,7 @@ To begin, you will need an Azure subscription where you can create the following
 4. Fill in the required fields and create the app registration.
 	- Name your application - if you are following the template for a default deployment, we recommend "Book-a-room".
 	- Select the Supported account type as Accounts in any organizational directory.
-
-	![App Registration page](/Images/RegisterPage.png)
+        [[/Images/RegisterPage.png|App Registration page]]
 	- For the Redirect URI
 		- Select Web.
 		- Set the URL to https://token.botframework.com/.auth/web/redirect.
@@ -43,8 +42,7 @@ To begin, you will need an Azure subscription where you can create the following
 			- Record the Application (client) ID value. You will use this value later as the Client ID when you register your Azure Active Directory application with your bot.
 			- Also record the Directory (tenant) ID value. You will also use this to register this application with your bot.
 
-	![Overview page](/Images/OverviewPage.png)
-
+        [[/Images/OverviewPage.png|Overview page]]
 5. In the navigation pane, click Certificates & secrets to create a secret for your application.
 	- Under Client secrets, click New client secret.
 	- Add a description to identify this secret from others you might need to create for this app, such as bot login.
@@ -195,10 +193,8 @@ Create Teams app package:
 
 4. Change the <<botId>> placeholder to your Azure Active Directory application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
 
-5. In the "validDomains" section, replace the <<appDomain>> with your bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "contosoBookARoom" as the base name, change the placeholder to contosoBookARoom.azurewebsites.net.
-
-	![manifest](Images/manifest.png)
-
+5. In the "validDomains" section, replace the <<appDomain>> with your bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "contosoBookARoom" as the base name, change the placeholder to contosoBookARoom.azurewebsites.net
+        [[/Images/manifest.png|Manifest file]]
 
 6. Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
 
