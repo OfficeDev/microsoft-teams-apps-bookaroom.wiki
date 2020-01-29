@@ -1,17 +1,18 @@
 
-![Architecture diagram](/Images/ArchitectureDiagram.png)
+[[/Images/ArchitectureDiagram.png|Architecture diagram]]
 
 ## BOT Commands
 
 The follwoing commands are supported: 
-| **Bot Command**         |**Bot Response**|          
-|----------------|-------------------------------|-----------------------------|
+
+|**Bot Command**|**Bot Response**|  
+|----------------|-----------------|
 |**Book room**|Presents list of favorite rooms which can be booked for a meeting|
 |**Manage favorites**|Responds with an adaptive card with action button to invoke the task module for managing user favorites|
 |**Help**|Presents a list of commands that the bot supports|
 
 
-The **Book-a-room bot** has the following main components:
+## Bot Components
 
 ### Bot app
 The bot is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0)  and [ASP.NET Core 2.](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.0) . The bot has a conversational interface with personal scope. The app majorly performs below actions - 
