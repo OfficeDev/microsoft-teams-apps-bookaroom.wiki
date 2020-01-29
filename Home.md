@@ -6,7 +6,7 @@ As a first run experience, it will suggest you to mark your frequently booked ro
 
 If any of your favorite rooms are not available or if you want to book a rooms at a new location, you can use the option to book any other available room for longer duration.
 
-Its currently designed to work only in personal scope.
+Book-a-room bot is designed to work in personal scope.
 
 A end-user interating with Book-a-room bot:
 [[/Images/Readme-2.png|Manage your favorite rooms]]
