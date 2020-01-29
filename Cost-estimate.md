@@ -1,4 +1,3 @@
-# Cost estimates
 
 ## Assumptions
 
@@ -47,8 +46,9 @@ The recommended SKU for a production environment is:
 Prices were taken from the [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/) on 01 Jan 2020, for the West US 2 region.
 
 Use the [Azure Pricing Calculator](https://azure.com/e/3d7c633e3b624c44b16d3ac25f8bc582) to model different service tiers and usage patterns.
+
 |**Resource**|**Tier**|**Load**|**Monthly price**|          
-|--------------------------|-----------------|-------------------------|--------------------------------------
+|------------|--------|--------|-----------------|
 |Storage Account (Table)|Standard_LRS|< 1GB data, 24,700 operations (Cost of table storage account will be same till 75,000 operations)|$0.06|
 |Storage account (Blob)|Standard_LRS|< 1GB data, 10,500 write operations, 500 read operations|$0.06|
 |Bot Channels Registration|F0|N/A|Free|
