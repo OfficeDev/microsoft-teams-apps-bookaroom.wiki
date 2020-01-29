@@ -1,3 +1,4 @@
+# General template issues
 
 **Generic possible issues**
 
@@ -22,7 +23,8 @@ After deployment, sync service will query rooms from Microsoft Exchange and inse
  - Search for Function App in search bar
  - Select Function app created for Book-a-room bot
  - Under 'Functions', expand 'ExchangeSyncFunction' and click on 'Monitor' 
-![Function app in Azure portal](/Images/AzureFunctionApp.png)
+
+[[/Images/AzureFunctionApp.png|Function app in Azure portal]]
 Here you can see whether app has successfully finished execution.
 
 **3. Meeting requests are rejected even though room status is available**
