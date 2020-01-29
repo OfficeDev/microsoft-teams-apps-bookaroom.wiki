@@ -1,4 +1,3 @@
-# Data stores
 
 The app uses the following data stores:
 
@@ -15,7 +14,7 @@ All these resources are created in your Azure subscription. None are hosted dire
   Accessed by bot app to retrieve rooms and Azure function for CRUD operation.
   
 | **Property Name**|**Value**|          
-|----------------|-------------------------------|-----------------------------|
+|------------------|---------|
 |PartitionKey|PartitionKey is building's alias which uniquely identifies building. |
 |RowKey|RowKey is room's alias which uniquely identifies room.|
 |TimeStamp|Date time of row creation.|
@@ -26,7 +25,7 @@ All these resources are created in your Azure subscription. None are hosted dire
 Accessed by bot app for CRUD operation.
 
 | **Property Name**|**Value**|          
-|----------------|-------------------------------|-----------------------------|
+|------------------|---------|
 |PartitionKey|User object identifier provided by Azure Active Directory.|
 |RowKey|Row key is the rooms alias which uniquely identifies room.|
 |TimeStamp|It contains the date time of row creation.|
@@ -38,7 +37,7 @@ Accessed by bot app for CRUD operation.
 Accessed by bot app for CRUD operation.
 
 | **Property Name**|**Value**|          
-|----------------|-------------------------------|-----------------------------|
+|------------------|---------|
 |PartitionKey|User object identifier provided by Azure Active Directory. |
 |RowKey|Random activity reference ID generated before sending card to user.|
 |TimeStamp|Date time of row creation.|
@@ -48,7 +47,7 @@ Accessed by bot app for CRUD operation.
 Accessed by bot app for CRUD operation.
 
 | **Property Name**|**Value**|          
-|----------------|-------------------------------|-----------------------------|
+|------------------|---------|
 |PartitionKey|Constant value 'msteams'. |
 |RowKey|User object identifier provided by Azure Active Directory.|
 |TimeStamp|Date time of row creation.|
