@@ -8,6 +8,8 @@ If any of your favorite rooms are not available or if you want to book a room at
 
 Book-a-room bot is designed to work in personal scope.
 
+This app template helps organizations build their custom room booking solutions by providing a solid starting point for the experience.
+
 A end-user interacting with Book-a-room bot:
 [[/Images/Readme-2.png|Manage your favorite rooms]]
 [[/Images/Readme-1.png|User favorite rooms]]
