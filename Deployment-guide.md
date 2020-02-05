@@ -1,6 +1,6 @@
 **Prerequisites**
 
-  
+Book-a-room bot reads the list of rooms and room list from Exchange using Microsoft Graph APIs. The application expects all meeting rooms to be a part of room list. Room lists are specially marked distribution groups that you can use the same way you use distribution groups. Please follow the steps outlined if you do not have room list [create a room list](https://docs.microsoft.com/en-us/exchange/recipients/room-mailboxes?view=exchserver-2019#create-a-room-list) and add existing rooms in the room list. 
 
 To begin, you will need an Azure subscription where you can create the following kinds of resources:
 - App service
@@ -18,9 +18,6 @@ To begin, you will need an Azure subscription where you can create the following
 - Application Insights
 
 - A copy of the Book-a-room app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-apps-bookaroom)
-
-
-  
 
 **Step 1: Register Azure Active Directory applications**
 
