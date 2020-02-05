@@ -4,7 +4,7 @@
 
 There are certain issues that can arise that are common to many of the app templates. Please check [here](https://github.com/OfficeDev/microsoft-teams-stickers-app/wiki/Troubleshooting) for reference to these.
 
-**Problems deploying to Azure**
+### **Problems while setting up the bot**
 
 **1. Bot returns 'You're not authorized to access this bot. Please contact your administrator for help.'**
 
