@@ -48,15 +48,14 @@ This happens when the Microsoft Azure application ID entered during the setup of
 
 Either register a new Microsoft Azure Active Directory application or delete the bot registration that is currently using the attempted Microsoft Azure application ID.
 
-### **Problems while customizing bot**
+### **Problems while running bot solution locally**
 **1. Client app packages restoration failure for first build**
 
-Once repository is cloned and you try to build the solution in Visual Studio, build fails due to multiple NPM packages fails to install.
+Once repository is cloned and you try to build the solution in Visual Studio, build fails due to multiple npm packages fails to install.
 
 **Fix**
 
-If you have cloned using Visual Studio, please retry to build solution after restarting Visual Studio.
-If you still get errors, navigate to 'ClientApp' folder in project directory using file explorer. Open command prompt at this location and type 'npm install'. This will install app the packages for client app. Once it is done, try rebuild solution from Visual Studio.
+Navigate to 'ClientApp' folder path in command prompt and run 'npm install'. This will install app the packages for client app. Once it is done, try rebuild solution from Visual Studio.
 
 **Didn't find your problem here?**
 
