@@ -15,20 +15,20 @@ The follwoing commands are supported:
 ## Bot Components
 
 ### Bot app
-The bot is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0)  and [ASP.NET Core 2.](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.0) . The bot has a conversational interface with personal scope. The app majorly performs below actions - 
+The bot is built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0)  and [ASP.NET Core 2.1](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1) . The bot has a conversational interface with personal scope. The app majorly performs below actions - 
  - Provides user sign in flow using bot service Azure Active Directory v2 connection settings to get favorite rooms based on user ID and check availability and book room using Microsoft Graph APIs.
  - Create meeting with user selections.
 
 
 ### Task module UI component
-Features such as manage user favorites and book other rooms (non-favorite) are implemented using ReactJs and .Net Core 2.1. A task module in Microsoft Teams uses Microsoft Teams Javascript SDK to support color themes and supports responsiveness.
+Features such as manage user favorites and book other rooms (non-favorite) are implemented using ReactJs and .Net Core 2.1. A task module in Microsoft Teams uses Microsoft Teams Javascript SDK to get current Teams context.
 
 ### Function app
 Recurring operation of room sync from Microsoft Exchange to Azure table storage created using .Net Core 2.1. It follows following steps for sync:
 1. Get list of buildings from Microsoft Graph API.
 2. Create batch of 10 buildings. (Useful for parallel execution)
 3. For every building in batch:
-	 - Get records from table storage matching building email ID.
+     - Get records from table storage matching building email ID.
      - Get rooms from Microsoft Graph API associated with building email ID.
      - Delete existing records from table storage matching building email ID.
      - Add records fetched from Microsoft Graph API to table storage.
