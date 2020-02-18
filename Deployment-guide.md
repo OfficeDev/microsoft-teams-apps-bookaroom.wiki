@@ -85,22 +85,17 @@ You now have an Azure Active Directory application configured.
 
   
 
-	- We recommend creating a new resource group.
+	- It is recommended to create a new resource group.
 
 	- The resource group location MUST be in a datacenter that supports: Application Insights; Azure Search, Function App. For an up-to-date list, click [here](https://azure.microsoft.com/en-us/global-infrastructure/services/?products=functions,cognitive-services,search,monitor), and select a region where the following services are available:
 
-  
-
-	- Application Insights
+ 	- Application Insights
 
 	- Azure Search
 
 	- Function App
-  
 
 5. Enter a "Base Resource Name", which the template uses to generate names for the other resources.
-
-  
 
 	- The app service name [Base Resource Name] must be available. For example, if you select bookaroom as the base name, the name bookaroom must be available (not taken); otherwise, the deployment will fail with a Conflict error.
 
@@ -110,8 +105,6 @@ You now have an Azure Active Directory application configured.
 
 6. Fill in the various IDs in the template:
 
-  
-
 	a. **Bot Client ID**: The application (client) ID of the Microsoft Teams bot app
 
 	b. **Bot Client Secret**: The client secret of the Microsoft Teams bot app
@@ -120,7 +113,6 @@ You now have an Azure Active Directory application configured.
   
   Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
   
-
 7. If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
 
 8. Agree to the Azure terms and conditions by clicking on the check box "I agree to the terms and conditions stated above" located at the bottom of the page.
@@ -131,13 +123,9 @@ You now have an Azure Active Directory application configured.
 
 11. Once the deployment has finished, you would be directed to a page that has the following fields:
 
-  
-
 	- BotId - This is the Microsoft Application ID for the Book-a-room bot.
 
 	- AppDomain - This is the base domain for the Book-a-room bot.
-
-  
 
 **Step 3: Set up authentication for bot**
 
