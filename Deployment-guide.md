@@ -31,13 +31,14 @@ To begin, you will need an Azure subscription where you can create the following
 	- Name your application - if you are following the template for a default deployment, we recommend "Book-a-room".
 	- Select the Supported account type as Accounts in any organizational directory.
         [[/Images/RegisterPage.png|App Registration page]]
-	- For the Redirect URI
+	- For the Redirect URIs
 		- Select Web.
 		- Set the URL to https://token.botframework.com/.auth/web/redirect.
 		- Click Register.
 			- Once it is created, Azure displays the Overview page for the app.
 			- Record the Application (client) ID value. You will use this value later as the Client ID when you register your Azure Active Directory application with your bot.
 			- Also record the Directory (tenant) ID value. You will also use this to register this application with your bot.
+       - Under Implict grant section in same page, please make sure to check 'Access tokens' and 'Id tokens' checkbox. 
 
         [[/Images/OverviewPage.png|Overview page]]
 5. In the navigation pane, click Certificates & secrets to create a secret for your application.
