@@ -22,7 +22,7 @@ All these resources are created in your Azure subscription. None are hosted dire
 |RoomName|Room name from exchange.|
 
 ## FavoriteRooms Table
-Accessed by bot app for CRUD operation.
+Stores user's favorite rooms and building details. 
 
 | **Property Name**|**Value**|          
 |------------------|---------|
@@ -34,7 +34,7 @@ Accessed by bot app for CRUD operation.
 |RoomName|Room name from exchange.|
 
 ## ActivityEntities Table
-Accessed by bot app for CRUD operation.
+Stores bot conversation activity id on user action
 
 | **Property Name**|**Value**|          
 |------------------|---------|
@@ -44,7 +44,7 @@ Accessed by bot app for CRUD operation.
 |ActivityId|Activity ID is used for updating card.          |
 
 ## UserConfiguration Table
-Accessed by bot app for CRUD operation.
+Stores user selected time zone  
 
 | **Property Name**|**Value**|          
 |------------------|---------|
