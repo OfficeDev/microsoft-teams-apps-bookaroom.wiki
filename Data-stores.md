@@ -20,6 +20,7 @@ All these resources are created in your Azure subscription. None are hosted dire
 |TimeStamp|Date time of row creation.|
 |BuildingName|Building name from exchange.          |
 |RoomName|Room name from exchange.|
+|IsDeleted|Boolean indicating whether room has been deleted from Microsoft Exchange.|
 
 ## FavoriteRooms Table
 Stores user's favorite rooms and building details. 
