@@ -1,6 +1,6 @@
 ## Conitnuous deployment to Azure app services
 
-continuous deployment service in Azure offers merging latest code changes to Azure hosted environment. It helps to seamlessly update the Azure services without need of new deployment.
+Continuous Deployment service in Azure app services offers merging latest code changes to Azure hosted environment from GitHub. It helps to seamlessly update the Azure services without need of new deployment.
 
 Please follow below steps to deploy latest changes to the app service:
 
