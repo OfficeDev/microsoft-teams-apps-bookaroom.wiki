@@ -22,4 +22,4 @@ Please follow below steps to deploy latest changes to the app service:
 
     _note_: please make sure that `Repository` name is pointing to correct OfficeDev repo.
 
-1. Once the deployment is successful, please check the application is working.
+1. Once the deployment is successful, please restart the app service and check the application is working.  
