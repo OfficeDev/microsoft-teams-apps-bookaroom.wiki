@@ -10,7 +10,7 @@ Please follow below steps to deploy latest changes to the app service:
 
     [[https://github.com/OfficeDev/microsoft-teams-apps-bookaroom/wiki/Images/Azure-appservice-menu.png|Azure app service menu blade]]
 
-1. Search and select the app service name (search for the `base resource name`) which is created during first deployment.
+1. Search and select the app service name (search for the `base resource name`) which is created during first deployment. For e.g. `constoso-faqplusv2`.azurewebsites.net
 
 1. Select Deployment Center under menu blade
 
