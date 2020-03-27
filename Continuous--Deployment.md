@@ -24,7 +24,7 @@ Please follow below steps to deploy latest changes to the app service:
 
 1. Once the deployment is successful, please restart the app service and check the application is working.  
 
-### Continous deployment in Azure Function Apps 
+### Continuous deployment in Azure Function Apps 
 
 Please follow below steps to deploy latest changes to the app service:
 
